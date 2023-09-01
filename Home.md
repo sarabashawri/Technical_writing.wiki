@@ -1,4 +1,4 @@
 Welcome to the Technical_writing wiki!
 
-#*Sara*
+# Sara
 >***Artificial intelligence***
