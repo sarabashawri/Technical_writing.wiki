@@ -6,7 +6,7 @@
 > **What is the calculator?**
 > - perform basic arithmetic calculations with the standard calculator. perform basic arithmetic calculations with the standard calculator. perform basic arithmetic calculations with the standard calculator.
 
-> [Functional Documentation](## Functional Documentation)
+> [Functional Documentation](#Functional Documentation)
 
 > ## Task-oriented Documentation 
 
