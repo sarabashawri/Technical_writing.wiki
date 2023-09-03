@@ -23,3 +23,5 @@
 2. Then press the ÷ sign
 3. Choose another number
 4. Then click = to see the result
+
+***video***
